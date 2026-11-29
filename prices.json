@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:02+09:00",
+ "updated": "2026-11-29T12:53+09:00",
  "rows": [
   {
    "id": "2026-11-02T00:56_d11",
@@ -1701,6 +1701,24 @@
    "depart_time": "15:15",
    "ret_airline": "全日空",
    "ret_time": "08:55",
+   "stops": 0,
+   "nonstop": true,
+   "price_level": "",
+   "source": "Google Flights"
+  },
+  {
+   "id": "2026-11-29T12:53_d10",
+   "checked": "2026-11-29",
+   "checked_at": "2026-11-29T12:53+09:00",
+   "trip": "d10",
+   "trip_label": "2/10 去 · 2/15 回",
+   "src": "google",
+   "price": 15205,
+   "airline": "东航",
+   "airport": "PKX",
+   "depart_time": "11:10",
+   "ret_airline": "南航",
+   "ret_time": "15:40",
    "stops": 0,
    "nonstop": true,
    "price_level": "",
