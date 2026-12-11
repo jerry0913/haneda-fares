@@ -1,22 +1,22 @@
-2026-12-10T20:27+09:00
+2026-12-11T13:33+09:00
 == 2/11 去 · 2/15 回 ==
-  PEK（只搜直飞） 共 0 条，直飞 0 条：
-  PKX 出错: JSONDecodeError('Extra data: line 1 column 231 (char 230)')
-  BJS（只搜直飞） 共 1 条，直飞 1 条：国航 PEK 11:55 ¥13174
-  PEK（不筛选） 共 6 条，直飞 3 条：全日空 PEK 08:25 ¥6074；日航 PEK 08:30 ¥6182；国航 PEK 11:55 ¥13174
+  PEK 出错: JSONDecodeError('Extra data: line 1 column 234 (char 233)')
+  PKX 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  BJS 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  PEK（不筛选） 共 7 条，直飞 3 条：全日空 PEK 08:25 ¥6074；日航 PEK 08:30 ¥6182；国航 PEK 11:55 ¥13174
   PKX（不筛选） 共 7 条，直飞 0 条：
     全日空 PEK 08:25 去 → 直飞回程：全日空 08:55 往返¥6074；全日空 17:25 往返¥6324；国航 18:00 往返¥13434
     日航 PEK 08:30 去 → 直飞回程：日航 08:50 往返¥6182；日航 17:00 往返¥6432
-    选回程出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
-记录: {"id": "2026-12-10T20:27_d11", "checked": "2026-12-10", "checked_at": "2026-12-10T20:27+09:00", "trip": "d11", "trip_label": "2/11 去 · 2/15 回", "src": "google", "price": 6074, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
+    国航 PEK 11:55 去 → 直飞回程：国航 18:00 往返¥14094
+记录: {"id": "2026-12-11T13:33_d11", "checked": "2026-12-11", "checked_at": "2026-12-11T13:33+09:00", "trip": "d11", "trip_label": "2/11 去 · 2/15 回", "src": "google", "price": 6074, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
 == 2/10 去 · 2/15 回 ==
   PEK（只搜直飞） 共 0 条，直飞 0 条：
-  PKX 出错: JSONDecodeError('Extra data: line 1 column 235 (char 234)')
-  BJS（只搜直飞） 共 2 条，直飞 2 条：国航 PEK 11:55 ¥13174；东航 PKX 11:10 ¥15179
+  PKX 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  BJS（只搜直飞） 共 2 条，直飞 2 条：国航 PEK 11:55 ¥13174；东航 PKX 11:10 ¥15172
   PEK（不筛选） 共 7 条，直飞 3 条：全日空 PEK 08:25 ¥6074；日航 PEK 08:30 ¥6182；国航 PEK 11:55 ¥13174
-  PKX（不筛选） 共 6 条，直飞 0 条：
+  PKX 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
     全日空 PEK 08:25 去 → 直飞回程：全日空 08:55 往返¥6074；全日空 17:25 往返¥6324；国航 18:00 往返¥13434
     日航 PEK 08:30 去 → 直飞回程：日航 08:50 往返¥6182；日航 17:00 往返¥6432
-    国航 PEK 11:55 去 → 直飞回程：全日空 17:25 往返¥7904；日航 17:00 往返¥7975；国航 18:00 往返¥14126；东航 16:40 往返¥14519
-    东航 PKX 11:10 去 → 直飞回程：全日空 17:25 往返¥7904；日航 17:00 往返¥7975；国航 18:00 往返¥14126；东航 16:40 往返¥14519
-记录: {"id": "2026-12-10T20:27_d10", "checked": "2026-12-10", "checked_at": "2026-12-10T20:27+09:00", "trip": "d10", "trip_label": "2/10 去 · 2/15 回", "src": "google", "price": 6074, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
+    选回程出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+    选回程出错: JSONDecodeError('Extra data: line 1 column 234 (char 233)')
+记录: {"id": "2026-12-11T13:33_d10", "checked": "2026-12-11", "checked_at": "2026-12-11T13:33+09:00", "trip": "d10", "trip_label": "2/10 去 · 2/15 回", "src": "google", "price": 6074, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
