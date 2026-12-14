@@ -1,24 +1,23 @@
-2026-12-14T11:34+09:00
+2026-12-14T19:56+09:00
 == 2/11 去 · 2/15 回 ==
-  PEK（只搜直飞） 共 0 条，直飞 0 条：
+  PEK 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
   PKX（只搜直飞） 共 1 条，直飞 1 条：南航 PKX 09:45 ¥6101
-  BJS 出错: JSONDecodeError('Extra data: line 1 column 236 (char 235)')
-  PEK（不筛选） 共 8 条，直飞 3 条：全日空 PEK 08:25 ¥5973；日航 PEK 08:30 ¥6181；国航 PEK 11:55 ¥13173
-  PKX（不筛选） 共 7 条，直飞 0 条：
-    全日空 PEK 08:25 去 → 直飞回程：全日空 08:55 往返¥5973；全日空 17:25 往返¥6323；国航 18:00 往返¥13433
-    南航 PKX 09:45 去 → 直飞回程：南航 15:40 往返¥6101；东航 16:40 往返¥19043
-    日航 PEK 08:30 去 → 直飞回程：日航 08:50 往返¥6181；日航 17:00 往返¥6431
-    国航 PEK 11:55 去 → 直飞回程：全日空 17:25 往返¥7897；日航 17:00 往返¥7968；国航 18:00 往返¥14114
-记录: {"id": "2026-12-14T11:34_d11", "checked": "2026-12-14", "checked_at": "2026-12-14T11:34+09:00", "trip": "d11", "trip_label": "2/11 去 · 2/15 回", "src": "google", "price": 5973, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
-== 2/10 去 · 2/15 回 ==
-  PEK 出错: JSONDecodeError('Extra data: line 1 column 236 (char 235)')
-  PKX（只搜直飞） 共 2 条，直飞 2 条：南航 PKX 09:45 ¥6251；东航 PKX 11:10 ¥15176
   BJS 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
   PEK（不筛选） 共 8 条，直飞 3 条：全日空 PEK 08:25 ¥5973；日航 PEK 08:30 ¥6181；国航 PEK 11:55 ¥13173
-  PKX 出错: JSONDecodeError('Extra data: line 1 column 236 (char 235)')
+  PKX 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+    全日空 PEK 08:25 去 → 直飞回程：全日空 17:25 往返¥7872；日航 17:00 往返¥7943；国航 18:00 往返¥14068
+    南航 PKX 09:45 去 → 直飞回程：南航 15:40 往返¥6101；东航 16:40 往返¥18996
+    日航 PEK 08:30 去 → 直飞回程：日航 08:50 往返¥6181；日航 17:00 往返¥6431
+    国航 PEK 11:55 去 → 直飞回程：全日空 17:25 往返¥7872；日航 17:00 往返¥7943；国航 18:00 往返¥14068
+记录: {"id": "2026-12-14T19:56_d11", "checked": "2026-12-14", "checked_at": "2026-12-14T19:56+09:00", "trip": "d11", "trip_label": "2/11 去 · 2/15 回", "src": "google", "price": 6101, "airline": "南航", "airport": "PKX", "depart_time": "09:45", "ret_airline": "南航", "ret_time": "15:40", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
+== 2/10 去 · 2/15 回 ==
+  PEK（只搜直飞） 共 0 条，直飞 0 条：
+  PKX 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  BJS（只搜直飞） 共 2 条，直飞 2 条：国航 PEK 11:55 ¥13173；东航 PKX 11:10 ¥15166
+  PEK（不筛选） 共 8 条，直飞 3 条：全日空 PEK 08:25 ¥5973；日航 PEK 08:30 ¥6181；国航 PEK 11:55 ¥13173
+  PKX 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
     全日空 PEK 08:25 去 → 直飞回程：全日空 08:55 往返¥5973；全日空 17:25 往返¥6323；国航 18:00 往返¥13433
     日航 PEK 08:30 去 → 直飞回程：日航 08:50 往返¥6181；日航 17:00 往返¥6431
-    南航 PKX 09:45 去 → 直飞回程：南航 15:40 往返¥6251；东航 16:40 往返¥19243
-    国航 PEK 11:55 去 → 直飞回程：全日空 17:25 往返¥7897；日航 17:00 往返¥7968；国航 18:00 往返¥14114
-    东航 PKX 11:10 去 → 直飞回程：南航 15:40 往返¥15176；东航 16:40 往返¥19671
-记录: {"id": "2026-12-14T11:34_d10", "checked": "2026-12-14", "checked_at": "2026-12-14T11:34+09:00", "trip": "d10", "trip_label": "2/10 去 · 2/15 回", "src": "google", "price": 5973, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
+    国航 PEK 11:55 去 → 直飞回程：全日空 17:25 往返¥7872；日航 17:00 往返¥7943；国航 18:00 往返¥14068；东航 16:40 往返¥14460
+    东航 PKX 11:10 去 → 直飞回程：全日空 17:25 往返¥7872；日航 17:00 往返¥7943；国航 18:00 往返¥14068；东航 16:40 往返¥14460
+记录: {"id": "2026-12-14T19:56_d10", "checked": "2026-12-14", "checked_at": "2026-12-14T19:56+09:00", "trip": "d10", "trip_label": "2/10 去 · 2/15 回", "src": "google", "price": 5973, "airline": "全日空", "airport": "PEK", "depart_time": "08:25", "ret_airline": "全日空", "ret_time": "08:55", "stops": 0, "nonstop": true, "price_level": "", "source": "Google Flights"}
