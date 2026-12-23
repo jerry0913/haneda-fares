@@ -1,6 +1,6 @@
-2026-12-23T12:31+09:00
+2026-12-24T03:01+09:00
 == 2/11 去 · 2/15 回 ==
-  PEK 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  PEK（只搜直飞） 共 0 条，直飞 0 条：
   PKX（只搜直飞） 共 0 条，直飞 0 条：
   BJS（只搜直飞） 共 0 条，直飞 0 条：
   PEK 出错: ValueError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
