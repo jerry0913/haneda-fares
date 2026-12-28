@@ -1,20 +1,15 @@
-2026-12-28T02:27+09:00
+2026-12-28T12:07+09:00
 == 2/11 去 · 2/15 回 ==
-  PEK 出错: PageFormatError("The page's flight data has an unknown layout.")
-  PKX 出错: PageFormatError("The page's flight data has an unknown layout.")
-  BJS 出错: PageFormatError("The page's flight data has an unknown layout.")
-  PEK 出错: PageFetchError('Google Flights answered with error 13 instead of flights.')
+  PEK 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
   PKX 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  BJS 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  PEK 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  PKX 出错: PageFormatError("The page's flight data has an unknown layout: list of 2 (list, list).")
 没拿到价格: RuntimeError('没找到去回都直飞的往返价')
 == 2/10 去 · 2/15 回 ==
   PEK 出错: ChallengeError("Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.")
-  PKX 出错: PageFetchError('Google Flights answered with error 13 instead of flights.')
-  BJS 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
-  PEK（不筛选） 共 10 条，直飞 5 条：全日空 PEK 15:15 ¥5824；日航 PEK 16:40 ¥5930；全日空 PEK 08:25 ¥6074；日航 PEK 08:30 ¥6180；国航 PEK 11:55 ¥13174
-  PKX 出错: ChallengeError("Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.")
-    选回程出错: PageFormatError("The page's flight data has an unknown layout.")
-    选回程出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
-    选回程出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
-    选回程出错: PageFormatError("The page's flight data has an unknown layout.")
-    选回程出错: PageFormatError("The page's flight data has an unknown layout.")
+  PKX 出错: PageFormatError("The page's flight data has an unknown layout: list of 2 (list, list).")
+  BJS 出错: ChallengeError("Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.")
+  PEK 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
+  PKX 出错: PageFormatError('Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.')
 没拿到价格: RuntimeError('没找到去回都直飞的往返价')
